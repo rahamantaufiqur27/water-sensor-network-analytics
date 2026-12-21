@@ -163,7 +163,7 @@ def anomaly_study(days: int = 45, per_class: int = 150) -> dict:
 
 
 def schedule_study() -> dict:
-    """Twelve-sensor network on Net3, one crew, one working week.
+    """Twelve-sensor network on Net3, one crew, three working days.
 
     Criticality comes from the placement model. The fault probabilities are
     illustrative inputs (in operation they are the classifier's output for

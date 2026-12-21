@@ -159,7 +159,7 @@ three on one utility's own network is the intended next step.
 
 ```bash
 pip install -e ".[dev]"
-pytest                               # 28 tests, offline
+pytest                               # 29 tests, offline
 python experiments/run_all.py        # all studies; downloads USGS data on first run
 ```
 
@@ -186,6 +186,12 @@ This project implements the analysis layer of the architecture described in:
   Values Service. <https://waterservices.usgs.gov/>
 
 This project is not affiliated with or endorsed by EPA or USGS.
+
+## More
+
+- [Methods note](docs/METHODS.md)
+- [Runnable example](examples/quickstart.py)
+- [Changelog](CHANGELOG.md)
 
 ## License
 

@@ -79,7 +79,7 @@ def fetch_station(site: str, days: int) -> pd.DataFrame:
 
 
 def clean(frame: pd.DataFrame, max_gap_steps: int = 8) -> pd.DataFrame:
-    """Bridge gaps of up to two hours; longer gaps stay empty."""
+    """Interpolate across gaps, filling at most the first two hours (8 samples) of each."""
     return frame.interpolate(limit=max_gap_steps, limit_area="inside")
 
 
