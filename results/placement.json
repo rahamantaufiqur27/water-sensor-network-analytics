@@ -1,0 +1,395 @@
+{
+  "network": "Net3",
+  "candidate_nodes": 92,
+  "scenarios": 184,
+  "settings": {
+    "network": "Net3",
+    "injection_hours": 12.0,
+    "mass_rate_kg_per_min": 0.1,
+    "threshold_mg_per_l": 0.1,
+    "horizon_hours": 48.0
+  },
+  "no_sensors": {
+    "time": 48.0,
+    "mass": 67.87664031982422
+  },
+  "curve": [
+    {
+      "objective": "time",
+      "budget": 1,
+      "optimal": 17.436141304347824,
+      "optimal_detected": 0.7391304347826086,
+      "optimal_sensors": [
+        "241"
+      ],
+      "proven_optimal": true,
+      "greedy": 17.436141304347824,
+      "random": 32.724945652173915,
+      "random_p10": 20.101902173913043,
+      "random_p90": 44.34415760869566,
+      "random_detected": 0.3660108695652174
+    },
+    {
+      "objective": "time",
+      "budget": 2,
+      "optimal": 12.0625,
+      "optimal_detected": 0.842391304347826,
+      "optimal_sensors": [
+        "15",
+        "247"
+      ],
+      "proven_optimal": true,
+      "greedy": 12.120923913043478,
+      "random": 26.51004347826087,
+      "random_p10": 16.65203804347826,
+      "random_p90": 38.59877717391304,
+      "random_detected": 0.500445652173913
+    },
+    {
+      "objective": "time",
+      "budget": 3,
+      "optimal": 8.771739130434783,
+      "optimal_detected": 0.8695652173913043,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 9.608695652173912,
+      "random": 22.400328804347826,
+      "random_p10": 15.206929347826087,
+      "random_p90": 32.14184782608696,
+      "random_detected": 0.5896847826086956
+    },
+    {
+      "objective": "time",
+      "budget": 4,
+      "optimal": 7.194293478260869,
+      "optimal_detected": 0.907608695652174,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "219",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 8.03125,
+      "random": 20.088698369565215,
+      "random_p10": 14.320516304347827,
+      "random_p90": 28.462635869565222,
+      "random_detected": 0.6357934782608695
+    },
+    {
+      "objective": "time",
+      "budget": 5,
+      "optimal": 6.351902173913044,
+      "optimal_detected": 0.9184782608695652,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "203",
+        "219",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 6.572010869565218,
+      "random": 18.316513586956525,
+      "random_p10": 13.320652173913043,
+      "random_p90": 25.16711956521739,
+      "random_detected": 0.6721413043478262
+    },
+    {
+      "objective": "time",
+      "budget": 6,
+      "optimal": 5.569293478260869,
+      "optimal_detected": 0.9402173913043478,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "166",
+        "203",
+        "219",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 5.789402173913044,
+      "random": 16.685369565217393,
+      "random_p10": 11.912771739130434,
+      "random_p90": 22.84225543478261,
+      "random_detected": 0.706
+    },
+    {
+      "objective": "time",
+      "budget": 8,
+      "optimal": 4.2771739130434785,
+      "optimal_detected": 0.967391304347826,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "166",
+        "167",
+        "203",
+        "219",
+        "231",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 4.460597826086956,
+      "random": 14.766304347826088,
+      "random_p10": 10.615217391304348,
+      "random_p90": 19.408559782608698,
+      "random_detected": 0.7423478260869564
+    },
+    {
+      "objective": "time",
+      "budget": 10,
+      "optimal": 3.239130434782609,
+      "optimal_detected": 0.9891304347826086,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "131",
+        "166",
+        "167",
+        "203",
+        "219",
+        "231",
+        "243",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 3.3668478260869565,
+      "random": 13.150426630434783,
+      "random_p10": 9.292934782608695,
+      "random_p90": 17.103532608695655,
+      "random_detected": 0.7726521739130435
+    },
+    {
+      "objective": "time",
+      "budget": 12,
+      "optimal": 2.285326086956522,
+      "optimal_detected": 1.0,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "131",
+        "166",
+        "167",
+        "203",
+        "213",
+        "219",
+        "225",
+        "231",
+        "243",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 2.328804347826087,
+      "random": 11.966826086956521,
+      "random_p10": 8.496875000000001,
+      "random_p90": 15.811956521739132,
+      "random_detected": 0.7941304347826087
+    },
+    {
+      "objective": "mass",
+      "budget": 1,
+      "optimal": 33.44905090332031,
+      "optimal_detected": 0.7336956521739131,
+      "optimal_sensors": [
+        "239"
+      ],
+      "proven_optimal": true,
+      "greedy": 33.44905090332031,
+      "random": 50.108456665039064,
+      "random_p10": 34.754634857177734,
+      "random_p90": 64.46261596679688,
+      "random_detected": 0.3660108695652174
+    },
+    {
+      "objective": "mass",
+      "budget": 2,
+      "optimal": 21.733531951904297,
+      "optimal_detected": 0.75,
+      "optimal_sensors": [
+        "35",
+        "247"
+      ],
+      "proven_optimal": true,
+      "greedy": 23.745471954345703,
+      "random": 41.44804151535034,
+      "random_p10": 29.70541591644287,
+      "random_p90": 55.8268482208252,
+      "random_detected": 0.500445652173913
+    },
+    {
+      "objective": "mass",
+      "budget": 3,
+      "optimal": 14.59714126586914,
+      "optimal_detected": 0.8586956521739131,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "247"
+      ],
+      "proven_optimal": true,
+      "greedy": 16.609081268310547,
+      "random": 35.58951364135742,
+      "random_p10": 26.427636909484864,
+      "random_p90": 47.5304615020752,
+      "random_detected": 0.5896847826086956
+    },
+    {
+      "objective": "mass",
+      "budget": 4,
+      "optimal": 12.612056732177734,
+      "optimal_detected": 0.8967391304347826,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "219",
+        "247"
+      ],
+      "proven_optimal": true,
+      "greedy": 12.966487884521484,
+      "random": 32.015279636383056,
+      "random_p10": 24.156346130371094,
+      "random_p90": 42.634128952026366,
+      "random_detected": 0.6357934782608695
+    },
+    {
+      "objective": "mass",
+      "budget": 5,
+      "optimal": 10.733675956726074,
+      "optimal_detected": 0.9184782608695652,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "203",
+        "219",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 10.981402397155762,
+      "random": 29.31332907676697,
+      "random_p10": 22.108119773864747,
+      "random_p90": 38.15926551818848,
+      "random_detected": 0.6721413043478262
+    },
+    {
+      "objective": "mass",
+      "budget": 6,
+      "optimal": 9.201606750488281,
+      "optimal_detected": 0.9402173913043478,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "166",
+        "203",
+        "219",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 9.449334144592285,
+      "random": 26.89205602264404,
+      "random_p10": 20.3031286239624,
+      "random_p90": 35.0148738861084,
+      "random_detected": 0.706
+    },
+    {
+      "objective": "mass",
+      "budget": 8,
+      "optimal": 6.903629302978516,
+      "optimal_detected": 0.9565217391304348,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "166",
+        "167",
+        "203",
+        "219",
+        "229",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 7.317791938781738,
+      "random": 23.84895881462097,
+      "random_p10": 18.395499801635744,
+      "random_p90": 30.476199150085453,
+      "random_detected": 0.7423478260869564
+    },
+    {
+      "objective": "mass",
+      "budget": 10,
+      "optimal": 5.362136363983154,
+      "optimal_detected": 0.9782608695652174,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "131",
+        "166",
+        "167",
+        "203",
+        "219",
+        "229",
+        "231",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 5.67205286026001,
+      "random": 21.290525926589964,
+      "random_p10": 15.890387725830077,
+      "random_p90": 27.014076423645022,
+      "random_detected": 0.7726521739130435
+    },
+    {
+      "objective": "mass",
+      "budget": 12,
+      "optimal": 3.8206429481506348,
+      "optimal_detected": 1.0,
+      "optimal_sensors": [
+        "15",
+        "35",
+        "131",
+        "166",
+        "167",
+        "203",
+        "219",
+        "225",
+        "229",
+        "231",
+        "243",
+        "253"
+      ],
+      "proven_optimal": true,
+      "greedy": 4.130559921264648,
+      "random": 19.332382614135742,
+      "random_p10": 14.365092945098876,
+      "random_p90": 24.401394653320317,
+      "random_detected": 0.7941304347826087
+    }
+  ],
+  "unequal_cost": {
+    "budget": 8,
+    "optimal": 5.828804347826087,
+    "optimal_sensors": [
+      "131",
+      "143",
+      "166",
+      "177",
+      "209",
+      "225",
+      "231",
+      "253"
+    ],
+    "optimal_cost": 8.0,
+    "greedy": 5.975543478260869
+  },
+  "criticality_budget5": {
+    "253": 5.520380434782608,
+    "15": 5.139945652173913,
+    "35": 1.8926630434782608,
+    "219": 1.5774456521739122,
+    "203": 0.8423913043478253
+  }
+}

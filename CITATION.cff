@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the article that describes the monitoring architecture whose analysis layer it implements."
+title: "sensornet: water sensor network analytics"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Rahaman
+    given-names: Taufiqur
+    affiliation: "Lamar University"
+preferred-citation:
+  type: article
+  title: "Smart Environmental Monitoring Systems for Air and Water Quality Management"
+  authors:
+    - family-names: Rahaman
+      given-names: Taufiqur
+  journal: "American Journal of Advanced Technology and Engineering Solutions"
+  volume: 1
+  issue: 1
+  start: 1
+  end: 19
+  year: 2025

@@ -1,0 +1,188 @@
+{
+  "settings": {
+    "crews": 1,
+    "hours_per_day": 8.0,
+    "days": 3
+  },
+  "sensors": [
+    {
+      "sensor": "15",
+      "criticality": 4.8790760869565215,
+      "p_fault": 0.22,
+      "service_hours": 6.0
+    },
+    {
+      "sensor": "253",
+      "criticality": 4.061141304347826,
+      "p_fault": 0.27,
+      "service_hours": 6.0
+    },
+    {
+      "sensor": "35",
+      "criticality": 1.5190217391304346,
+      "p_fault": 0.42,
+      "service_hours": 6.0
+    },
+    {
+      "sensor": "166",
+      "criticality": 0.7826086956521738,
+      "p_fault": 0.29,
+      "service_hours": 4.0
+    },
+    {
+      "sensor": "231",
+      "criticality": 0.7133152173913042,
+      "p_fault": 0.45,
+      "service_hours": 3.0
+    },
+    {
+      "sensor": "203",
+      "criticality": 0.6019021739130435,
+      "p_fault": 0.56,
+      "service_hours": 4.0
+    },
+    {
+      "sensor": "167",
+      "criticality": 0.574728260869565,
+      "p_fault": 0.3,
+      "service_hours": 3.0
+    },
+    {
+      "sensor": "219",
+      "criticality": 0.5230978260869561,
+      "p_fault": 0.11,
+      "service_hours": 6.0
+    },
+    {
+      "sensor": "131",
+      "criticality": 0.5190217391304346,
+      "p_fault": 0.33,
+      "service_hours": 4.0
+    },
+    {
+      "sensor": "225",
+      "criticality": 0.5190217391304346,
+      "p_fault": 0.6,
+      "service_hours": 3.0
+    },
+    {
+      "sensor": "243",
+      "criticality": 0.5190217391304346,
+      "p_fault": 0.12,
+      "service_hours": 4.0
+    },
+    {
+      "sensor": "213",
+      "criticality": 0.4347826086956519,
+      "p_fault": 0.33,
+      "service_hours": 4.0
+    }
+  ],
+  "plans": {
+    "optimal": {
+      "risk_removed_fraction": 0.44053746934478133,
+      "sensors_serviced": 4,
+      "hours_used_by_day": [
+        6.0,
+        6.0,
+        7.0
+      ],
+      "schedule": [
+        {
+          "day": 0,
+          "sensor": "253",
+          "service_hours": 6.0,
+          "priority": 1.096508152173913
+        },
+        {
+          "day": 1,
+          "sensor": "15",
+          "service_hours": 6.0,
+          "priority": 1.0733967391304347
+        },
+        {
+          "day": 2,
+          "sensor": "203",
+          "service_hours": 4.0,
+          "priority": 0.33706521739130435
+        },
+        {
+          "day": 2,
+          "sensor": "231",
+          "service_hours": 3.0,
+          "priority": 0.3209918478260869
+        }
+      ]
+    },
+    "ranked by p_fault": {
+      "risk_removed_fraction": 0.2538944527435746,
+      "sensors_serviced": 5,
+      "hours_used_by_day": [
+        7.0,
+        7.0,
+        6.0
+      ],
+      "schedule": [
+        {
+          "day": 0,
+          "sensor": "225",
+          "service_hours": 3.0,
+          "priority": 0.31141304347826076
+        },
+        {
+          "day": 0,
+          "sensor": "203",
+          "service_hours": 4.0,
+          "priority": 0.33706521739130435
+        },
+        {
+          "day": 1,
+          "sensor": "231",
+          "service_hours": 3.0,
+          "priority": 0.3209918478260869
+        },
+        {
+          "day": 2,
+          "sensor": "35",
+          "service_hours": 6.0,
+          "priority": 0.6379891304347826
+        },
+        {
+          "day": 1,
+          "sensor": "213",
+          "service_hours": 4.0,
+          "priority": 0.14347826086956514
+        }
+      ]
+    },
+    "ranked by score": {
+      "risk_removed_fraction": 0.43908684032964745,
+      "sensors_serviced": 3,
+      "hours_used_by_day": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "schedule": [
+        {
+          "day": 0,
+          "sensor": "253",
+          "service_hours": 6.0,
+          "priority": 1.096508152173913
+        },
+        {
+          "day": 1,
+          "sensor": "15",
+          "service_hours": 6.0,
+          "priority": 1.0733967391304347
+        },
+        {
+          "day": 2,
+          "sensor": "35",
+          "service_hours": 6.0,
+          "priority": 0.6379891304347826
+        }
+      ]
+    }
+  }
+}
